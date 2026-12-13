@@ -1,0 +1,32 @@
+<mxfile host="app.diagrams.net" modified="2026-12-13T15:45:00.000Z" agent="ChatGPT" version="24.7.17">
+  <diagram id="microservices-architecture" name="Microservices Architecture">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/><mxCell id="1" parent="0"/>
+        <mxCell id="client" value="Customer / Mobile App" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DDEEFF;strokeColor=#2878C8;strokeWidth=2;fontSize=22;fontStyle=1;fontColor=#12345A;" vertex="1" parent="1">
+          <mxGeometry x="570" y="40" width="420" height="85" as="geometry"/>
+        </mxCell>
+        <mxCell id="gateway" value="API Gateway" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5F5F2;strokeColor=#20A6A0;strokeWidth=3;fontSize=24;fontStyle=1;fontColor=#12345A;" vertex="1" parent="1">
+          <mxGeometry x="640" y="205" width="280" height="85" as="geometry"/>
+        </mxCell>
+        <mxCell id="user" value="User Service&#xa;Accounts" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DDEEFF;strokeColor=#3182CE;strokeWidth=2;fontSize=18;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="55" y="440" width="210" height="105" as="geometry"/></mxCell>
+        <mxCell id="restaurant" value="Restaurant Service&#xa;Restaurants" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DDF6D8;strokeColor=#4CAF50;strokeWidth=2;fontSize=18;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="305" y="440" width="210" height="105" as="geometry"/></mxCell>
+        <mxCell id="menu" value="Menu Service&#xa;Food Items" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE4C7;strokeColor=#F28C28;strokeWidth=2;fontSize=18;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="555" y="440" width="210" height="105" as="geometry"/></mxCell>
+        <mxCell id="cart" value="Cart Service&#xa;Shopping Cart" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8DFFF;strokeColor=#8A63D2;strokeWidth=2;fontSize=18;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="805" y="440" width="210" height="105" as="geometry"/></mxCell>
+        <mxCell id="order" value="Order Service&#xa;Orders" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5F5EF;strokeColor=#20A995;strokeWidth=2;fontSize=18;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="1055" y="440" width="210" height="105" as="geometry"/></mxCell>
+        <mxCell id="payment" value="Payment Service&#xa;Payments" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DDEEFF;strokeColor=#3182CE;strokeWidth=2;fontSize=18;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="180" y="700" width="210" height="105" as="geometry"/></mxCell>
+        <mxCell id="delivery" value="Delivery Service&#xa;Delivery" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFDCE3;strokeColor=#E45A78;strokeWidth=2;fontSize=18;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="555" y="700" width="210" height="105" as="geometry"/></mxCell>
+        <mxCell id="notification" value="Notification Service&#xa;Notifications" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6A500;strokeWidth=2;fontSize=18;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="930" y="700" width="230" height="105" as="geometry"/></mxCell>
+        <mxCell id="c1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#123F78;strokeWidth=3;endArrow=block;endFill=1;" edge="1" parent="1" source="client" target="gateway"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="euser" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#123F78;strokeWidth=2;endArrow=block;endFill=1;" edge="1" parent="1" source="gateway" target="user"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="erest" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#123F78;strokeWidth=2;endArrow=block;endFill=1;" edge="1" parent="1" source="gateway" target="restaurant"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="emenu" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#123F78;strokeWidth=2;endArrow=block;endFill=1;" edge="1" parent="1" source="gateway" target="menu"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ecart" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#123F78;strokeWidth=2;endArrow=block;endFill=1;" edge="1" parent="1" source="gateway" target="cart"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="eorder" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#123F78;strokeWidth=2;endArrow=block;endFill=1;" edge="1" parent="1" source="gateway" target="order"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="epayment" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#123F78;strokeWidth=2;endArrow=block;endFill=1;" edge="1" parent="1" source="gateway" target="payment"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edelivery" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#123F78;strokeWidth=2;endArrow=block;endFill=1;" edge="1" parent="1" source="gateway" target="delivery"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="enotification" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#123F78;strokeWidth=2;endArrow=block;endFill=1;" edge="1" parent="1" source="gateway" target="notification"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
